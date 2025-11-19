@@ -1,6 +1,0 @@
-D:\FUNDAMENTOS DE ALGORITMOS\PROYECTO_FINAL\Biblioteca_ProyectoFinal\bin\Debug\Biblioteca_ProyectoFinal.dll
-D:\FUNDAMENTOS DE ALGORITMOS\PROYECTO_FINAL\Biblioteca_ProyectoFinal\bin\Debug\Biblioteca_ProyectoFinal.pdb
-D:\FUNDAMENTOS DE ALGORITMOS\PROYECTO_FINAL\Biblioteca_ProyectoFinal\obj\Debug\Biblioteca_ProyectoFinal.csproj.AssemblyReference.cache
-D:\FUNDAMENTOS DE ALGORITMOS\PROYECTO_FINAL\Biblioteca_ProyectoFinal\obj\Debug\Biblioteca_ProyectoFinal.csproj.CoreCompileInputs.cache
-D:\FUNDAMENTOS DE ALGORITMOS\PROYECTO_FINAL\Biblioteca_ProyectoFinal\obj\Debug\Biblioteca_ProyectoFinal.dll
-D:\FUNDAMENTOS DE ALGORITMOS\PROYECTO_FINAL\Biblioteca_ProyectoFinal\obj\Debug\Biblioteca_ProyectoFinal.pdb
